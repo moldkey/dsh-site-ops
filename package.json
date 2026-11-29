@@ -1,0 +1,24 @@
+{
+  "name": "dsh-site-ops",
+  "version": "0.1.0",
+  "description": "Unscoped entry for DSH Ops Workbench · AI 宝塔. Installs and re-exports @liangjiehappy/dsh-ops.",
+  "main": "index.js",
+  "type": "commonjs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moldkey/dsh-ops-workbench.git"
+  },
+  "homepage": "https://deepseekbase.com/plugins/liangjiehappy-dsh-ops/",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "ops",
+    "nginx",
+    "site-builder",
+    "ai"
+  ],
+  "dependencies": {
+    "@liangjiehappy/dsh-ops": "^0.5.20"
+  }
+}
